@@ -1,4 +1,4 @@
-echo "# soloyo.gitgub.lol" >> README.md 
+echo "# https://asennour099-dev.github.io/soloyo.gitgub.lol/ " >> README.md 
 git init 
 git add README.md 
 git commit -m "primer commit" 
